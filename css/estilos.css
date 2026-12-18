@@ -1,0 +1,85 @@
+:root {
+  --cafe: #2b1a12;
+  --cafe-pie: #1f140f;
+  --crema: #f6efe5;
+  --crema-fuerte: #f1e0c8;
+  --dorado: #c8893b;
+  --dorado-texto: #8a5718;
+  --suave: #665a52;
+}
+body { font-family: "Inter", system-ui, sans-serif; color: var(--cafe); }
+.titulo-hero { font-size: clamp(2rem, 4.2vw, 3.4rem); font-weight: 700; line-height: 1.12; margin-bottom: 1.25rem; }
+.titulo { font-size: clamp(1.6rem, 3vw, 2.5rem); font-weight: 700; line-height: 1.2; }
+.texto-suave { color: var(--suave); }
+.texto-dorado { color: var(--dorado-texto); }
+.fondo-crema { background: var(--crema); }
+.fondo-oscuro { background: var(--cafe); color: #f3e9dd; }
+.fondo-dorado { background: var(--dorado); color: var(--cafe); }
+.navbar-brand { color: var(--cafe) !important; letter-spacing: .03em; }
+.grano { width: 18px; height: 26px; background: var(--dorado); border-radius: 50%; transform: rotate(-25deg); }
+.navbar-light .navbar-nav .nav-link { color: var(--cafe); font-weight: 600; }
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active { color: var(--dorado-texto); }
+.btn { font-weight: 600; border-radius: .6rem; padding: .7rem 1.4rem; }
+.btn-cafe { background: var(--dorado); border-color: var(--dorado); color: var(--cafe); }
+.btn-cafe:hover, .btn-cafe:active { background: #dca255; border-color: #dca255; color: var(--cafe); }
+.btn-oscuro { background: var(--cafe); border-color: var(--cafe); color: #fff; }
+.btn-oscuro:hover, .btn-oscuro:active { background: #4a2e20; color: #fff; }
+.btn-linea { border: 1px solid var(--cafe); color: var(--cafe); }
+.btn-linea:hover { background: var(--cafe); color: #fff; }
+a:focus-visible, button:focus-visible, .btn:focus-visible, .form-control:focus-visible {
+  outline: 3px solid #1769d1; outline-offset: 3px;
+}
+.etiqueta { display: inline-block; background: var(--crema-fuerte); color: #7a4c14; font-size: .75rem; font-weight: 700; letter-spacing: .05em; padding: .4rem 1rem; border-radius: 2rem; }
+.etiqueta-oscura { background: #46301f; color: #f6dfbd; }
+.tarjeta { border: 1px solid #eadfcf; border-radius: 1.4rem; box-shadow: 0 8px 24px rgba(43, 26, 18, .08); }
+article.tarjeta { transition: transform .2s; }
+article.tarjeta:hover { transform: translateY(-4px); }
+.testimonio { background: var(--crema); border: 0; border-radius: 1.4rem; }
+.numero { display: inline-flex; align-items: center; justify-content: center; width: 3rem; height: 3rem; border-radius: .8rem; background: var(--crema-fuerte); font-weight: 700; }
+.numero-oscuro { background: var(--cafe); color: #fff; border-radius: 50%; }
+.enlace { color: var(--dorado-texto); font-weight: 700; text-decoration: none; }
+.enlace:hover { color: var(--cafe); text-decoration: underline; }
+.foto { border-radius: 1.4rem; object-fit: cover; }
+.foto-hero { aspect-ratio: 1 / 1; max-height: 520px; }
+.foto-producto.card-img-top { aspect-ratio: 5 / 3; border-radius: 1.4rem; }
+.presentacion { color: var(--dorado-texto); font-size: .75rem; font-weight: 700; letter-spacing: .06em; }
+.pastilla { display: inline-block; background: var(--cafe); color: #fff; padding: .7rem 1.4rem; border-radius: 3rem; font-size: clamp(1.25rem, 2.6vw, 2rem); }
+.portada .carousel-inner { padding-bottom: 4.5rem !important; }
+.portada .carousel-control-prev, .portada .carousel-control-next { top: 50%; bottom: auto; width: 2.75rem; height: 2.75rem; margin: 0 .5rem; transform: translateY(-50%); background: #fff; color: var(--cafe); border-radius: 50%; opacity: 1; font-size: 1.8rem; line-height: 1; box-shadow: 0 4px 12px rgba(0,0,0,.2); }
+.portada .carousel-indicators button { width: 10px; height: 10px; border: 0; border-radius: 1rem; background: var(--dorado); }
+.portada .carousel-indicators .active { width: 28px; }
+@media (max-width: 1499.98px) {
+  .portada .carousel-control-prev, .portada .carousel-control-next { top: auto; bottom: .75rem; transform: none; margin: 0 1rem; }
+}
+.cifra { color: #d79a4e; font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; }
+.cifra-chica { color: var(--dorado-texto); font-size: 1.8rem; }
+.lista-check li::before { content: "✓"; flex: 0 0 1.6rem; height: 1.6rem; margin-right: .75rem; border-radius: 50%; background: var(--dorado); color: var(--cafe); display: flex; align-items: center; justify-content: center; font-weight: 700; }
+.parametros { background: #3d2a1f; border-radius: 1rem; padding: .5rem 0; }
+.parametros dd { color: #e3a960; white-space: nowrap; }
+.banner { min-height: 440px; color: #fff; background-size: cover; background-position: center; }
+.banner-productos { background-image: linear-gradient(90deg, rgba(25,14,8,.8), rgba(25,14,8,.15)), url("../img/portada-productos.jpg"); }
+.banner-contacto { background-color: var(--cafe); background-image: linear-gradient(90deg, rgba(25,14,8,.82), rgba(25,14,8,.25)), url("../img/portada-productos.jpg"); }
+#formulario { scroll-margin-top: 90px; }
+.pie { background: var(--cafe-pie); color: #c9b8a8; font-size: .92rem; }
+.pie a { color: #c9b8a8; text-decoration: none; line-height: 2; }
+.pie a:hover { color: #e3a960; text-decoration: underline; }
+.pie address { line-height: 2; }
+@media (prefers-reduced-motion: reduce) {
+  article.tarjeta, .carousel-item { transition: none; }
+}
+.form-label { color: var(--cafe); }
+.form-control, .form-select { border-color: #eadfcf; border-radius: .7rem; padding: .75rem 1rem; color: var(--cafe); }
+.form-control::placeholder { color: #7d716a; }
+.form-control:focus, .form-select:focus { border-color: var(--dorado); box-shadow: 0 0 0 .2rem rgba(200, 137, 59, .25); }
+.fondo-oscuro.tarjeta { border-color: var(--cafe); box-shadow: none; }
+.enlace-claro { color: #e3a960; font-weight: 700; text-decoration: none; }
+.enlace-claro:hover { color: #fff; text-decoration: underline; }
+.tabla-horario { --bs-table-bg: transparent; --bs-table-color: #f3e9dd; --bs-table-border-color: #46301f; color: #f3e9dd; }
+.tabla-horario th, .tabla-horario td { padding-left: 0; background: transparent; color: #f3e9dd; }
+.tabla-horario td { text-align: right; font-weight: 700; color: #e3a960; }
+.mapa { min-height: 260px; border-radius: 1.4rem; overflow: hidden; border: 1px solid #eadfcf; background: var(--crema-fuerte); }
+.mapa iframe { width: 100%; height: 100%; min-height: 260px; border: 0; display: block; }
+h1, h2, h3, .h4, .h5, .h6 { color: var(--cafe); }
+.fondo-oscuro h2, .fondo-oscuro .h3, .fondo-oscuro .h4, .banner h1, .pie h2, .pastilla { color: #fff; }
+.fondo-dorado h2 { color: var(--cafe); }

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Procesadora de café peruano en Lima.">
+  <title>Inicio | Café Andino</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3" aria-label="Principal">
+      <div class="container-xxl px-4">
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html"><span class="grano me-2" aria-hidden="true"></span>CAFÉ ANDINO</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav mx-auto gap-lg-3 py-2 py-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="procesos.html">Procesos</a></li>
+          <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+          <a class="btn btn-cafe" href="contacto.html">Solicitar cotización</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="portada" class="carousel slide fondo-crema portada" data-bs-ride="carousel" data-bs-interval="7000" aria-label="Destacados">
+      <div class="carousel-inner py-5">
+        <div class="carousel-item active">
+          <div class="container-xxl px-4">
+            <div class="row align-items-center g-4 g-lg-5">
+              <div class="col-12 col-lg-6">
+                <p class="etiqueta">PROCESADORA DE CAFÉ · LIMA, PERÚ</p>
+                <h1 class="titulo-hero">Del cerezo al grano de exportación, con trazabilidad en cada lote.</h1>
+                <p class="lead fs-6 texto-suave">Beneficio húmedo y seco, tostado y empaque para cafés de origen peruano. Control de calidad en cada etapa del proceso.</p>
+                <div class="d-flex flex-wrap gap-2 my-3">
+                  <a class="btn btn-cafe" href="contacto.html">Solicitar cotización</a>
+                  <a class="btn btn-linea" href="procesos.html">Ver procesos</a>
+                </div>
+                <p class="small fw-bold texto-dorado mb-0">ISO 22000 · Orgánico · Comercio Justo</p>
+              </div>
+              <div class="col-12 col-lg-6"><img class="img-fluid w-100 foto foto-hero" src="img/inicio-planta.jpg" alt="Operarios seleccionando granos de café en camas de secado"></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="container-xxl px-4">
+            <div class="row align-items-center g-4 g-lg-5">
+              <div class="col-12 col-lg-6">
+                <p class="etiqueta">PROCESOS CONTROLADOS</p>
+                <h2 class="titulo-hero">Ocho etapas medidas, desde la recepción hasta el empaque.</h2>
+                <p class="lead fs-6 texto-suave">Registramos humedad, temperatura y pH para lograr un perfil de taza consistente.</p>
+                <div class="d-flex flex-wrap gap-2 my-3">
+                  <a class="btn btn-cafe" href="contacto.html">Solicitar cotización</a>
+                  <a class="btn btn-linea" href="procesos.html">Ver procesos</a>
+                </div>
+                <p class="small fw-bold texto-dorado mb-0">ISO 22000 · Orgánico · Comercio Justo</p>
+              </div>
+              <div class="col-12 col-lg-6"><img class="img-fluid w-100 foto foto-hero" src="img/procesos-seleccion.jpg" alt="Selección manual de cerezos de café en una faja"></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="container-xxl px-4">
+            <div class="row align-items-center g-4 g-lg-5">
+              <div class="col-12 col-lg-6">
+                <p class="etiqueta">CONTROL DE CALIDAD</p>
+                <h2 class="titulo-hero">Cada lote se cata antes de salir de planta.</h2>
+                <p class="lead fs-6 texto-suave">Humedad, densidad, defectos y puntaje en taza quedan registrados por lote.</p>
+                <div class="d-flex flex-wrap gap-2 my-3">
+                  <a class="btn btn-cafe" href="contacto.html">Solicitar cotización</a>
+                  <a class="btn btn-linea" href="procesos.html">Ver procesos</a>
+                </div>
+                <p class="small fw-bold texto-dorado mb-0">ISO 22000 · Orgánico · Comercio Justo</p>
+              </div>
+              <div class="col-12 col-lg-6"><img class="img-fluid w-100 foto foto-hero" src="img/control-calidad.jpg" alt="Mesa de catación con tazas y frascos de café"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#portada" data-bs-slide="prev"><span aria-hidden="true">‹</span><span class="visually-hidden">Anterior</span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#portada" data-bs-slide="next"><span aria-hidden="true">›</span><span class="visually-hidden">Siguiente</span></button>
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#portada" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+        <button type="button" data-bs-target="#portada" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+        <button type="button" data-bs-target="#portada" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+      </div>
+    </section>
+
+    <section class="fondo-oscuro py-5" aria-label="Indicadores">
+      <div class="container-xxl px-4">
+        <div class="row g-4">
+          <div class="col-6 col-lg-3"><p class="cifra mb-0">+15</p><p class="small mb-0">años procesando café peruano</p></div>
+          <div class="col-6 col-lg-3"><p class="cifra mb-0">12 t</p><p class="small mb-0">de capacidad diaria</p></div>
+          <div class="col-6 col-lg-3"><p class="cifra mb-0">9</p><p class="small mb-0">países de destino</p></div>
+          <div class="col-6 col-lg-3"><p class="cifra mb-0">100%</p><p class="small mb-0">de lotes con trazabilidad</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container-xxl px-4 py-lg-4">
+        <p class="etiqueta">NUESTROS SERVICIOS</p>
+        <h2 class="titulo">Procesamiento integral para productores y exportadores</h2>
+        <p class="texto-suave">Desde el beneficio húmedo hasta el empaque final, con control por lote en cada etapa.</p>
+        <div class="row g-3 mt-3">
+          <div class="col-12 col-md-4">
+            <article class="card tarjeta h-100"><div class="card-body p-4 d-flex flex-column">
+              <span class="numero mb-3">01</span>
+              <h3 class="h5 fw-bold">Beneficio húmedo y seco</h3>
+              <p class="card-text small texto-suave">Despulpado, fermentación y secado controlados según el perfil del grano y el origen del lote.</p>
+              <a class="enlace mt-auto" href="procesos.html" aria-label="Conocer más sobre beneficio húmedo y seco">Conocer más →</a>
+            </div></article>
+          </div>
+          <div class="col-12 col-md-4">
+            <article class="card tarjeta h-100"><div class="card-body p-4 d-flex flex-column">
+              <span class="numero mb-3">02</span>
+              <h3 class="h5 fw-bold">Tostado y molienda</h3>
+              <p class="card-text small texto-suave">Perfiles de tueste a medida para café de especialidad, comercial o de exportación.</p>
+              <a class="enlace mt-auto" href="procesos.html" aria-label="Conocer más sobre tostado y molienda">Conocer más →</a>
+            </div></article>
+          </div>
+          <div class="col-12 col-md-4">
+            <article class="card tarjeta h-100"><div class="card-body p-4 d-flex flex-column">
+              <span class="numero mb-3">03</span>
+              <h3 class="h5 fw-bold">Empaque y logística</h3>
+              <p class="card-text small texto-suave">Sacos de yute o GrainPro con trazabilidad por lote y documentación lista para exportar.</p>
+              <a class="enlace mt-auto" href="procesos.html" aria-label="Conocer más sobre empaque y logística">Conocer más →</a>
+            </div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fondo-crema py-5" id="nosotros">
+      <div class="container-xxl px-4 py-lg-4">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-6"><img class="img-fluid w-100 foto" src="img/nosotros.jpg" alt="Productora seleccionando cerezos de café en la montaña"></div>
+          <div class="col-12 col-lg-6">
+        <p class="etiqueta">NOSOTROS</p>
+        <h2 class="titulo">Más de 15 años transformando café de origen peruano</h2>
+        <p class="texto-suave">Trabajamos directamente con cooperativas y productores de Cajamarca, Junín y Cusco, con procesos que se miden y se registran en cada lote.</p>
+            <ul class="lista-check list-unstyled">
+              <li class="d-flex align-items-center mb-3">Compra directa a cooperativas de origen</li>
+              <li class="d-flex align-items-center mb-3">Registro de humedad, temperatura y pH por lote</li>
+              <li class="d-flex align-items-center">Documentación lista para exportar</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container-xxl px-4 py-lg-4">
+        <p class="etiqueta">TESTIMONIOS</p>
+        <h2 class="titulo">Lo que dicen nuestros socios comerciales</h2>
+        <p class="texto-suave">Testimonios de demostración para validar el diseño.</p>
+        <div class="row g-3 mt-3">
+          <div class="col-12 col-md-4">
+            <figure class="card testimonio h-100 mb-0"><div class="card-body p-4">
+              <blockquote><p>“Nos dan trazabilidad por lote y tiempos de despacho confiables. Eso cambió nuestra relación con compradores de Europa.”</p></blockquote>
+              <figcaption class="small fw-bold texto-dorado">Cooperativa · Cajamarca</figcaption>
+            </div></figure>
+          </div>
+          <div class="col-12 col-md-4">
+            <figure class="card testimonio h-100 mb-0"><div class="card-body p-4">
+              <blockquote><p>“El control de humedad y el empaque nos permitió cumplir con los requisitos de importación sin reprocesos.”</p></blockquote>
+              <figcaption class="small fw-bold texto-dorado">Exportadora · Lima</figcaption>
+            </div></figure>
+          </div>
+          <div class="col-12 col-md-4">
+            <figure class="card testimonio h-100 mb-0"><div class="card-body p-4">
+              <blockquote><p>“Perfiles de tueste consistentes en cada entrega. Nuestros clientes lo notan en taza.”</p></blockquote>
+              <figcaption class="small fw-bold texto-dorado">Cafetería de especialidad · Lima</figcaption>
+            </div></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fondo-dorado py-5">
+      <div class="container-xxl px-4 py-lg-3 d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+        <div><h2 class="titulo">¿Listo para tu próximo lote?</h2><p class="mb-0">Solicita muestras y una cotización por volumen en menos de 24 horas.</p></div>
+        <a class="btn btn-oscuro flex-shrink-0" href="contacto.html">Solicitar cotización</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie pt-5 pb-4">
+    <div class="container-xxl px-4">
+      <div class="row g-4 pb-4">
+        <div class="col-12 col-md-6 col-lg-3">
+          <h2 class="h5 fw-bold text-white">CAFÉ ANDINO</h2>
+          <p>Procesadora de café de origen peruano en Lima. Beneficio húmedo y seco, tostado y empaque para exportación.</p>
+        </div>
+        <nav class="col-12 col-md-6 col-lg-3" aria-label="Pie de página">
+          <h2 class="h6 fw-bold text-white">Navegación</h2>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="procesos.html">Procesos</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h2 class="h6 fw-bold text-white">Contacto</h2>
+          <address>Av. Industrial 1450, Ate, Lima<br><a href="tel:+5110000000">+51 1 000 0000</a><br><a href="mailto:ventas@cafeandino.pe">ventas@cafeandino.pe</a></address>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h2 class="h6 fw-bold text-white">Horario</h2>
+          <p>Lun–Vie 7:00 – 17:00<br>Sáb 8:00 – 12:00</p>
+        </div>
+      </div>
+      <p class="border-top border-secondary pt-4 mb-0 small">© 2026 Café Andino · Prototipo de demostración</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
